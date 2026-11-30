@@ -5,22 +5,22 @@
     <parent>
         <artifactId>powerjob</artifactId>
         <groupId>org.jeckxu.magical</groupId>
-        <version>5.1.7_SB3</version>
+        <version>5.1.7_SB3.5</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <artifactId>powerjob-worker-samples</artifactId>
-    <version>5.1.7_SB3</version>
+    <version>5.1.7_SB3.5</version>
 
     <properties>
         <springboot.version>3.5.16</springboot.version>
-        <powerjob.worker.starter.version>5.1.7_SB3</powerjob.worker.starter.version>
+        <powerjob.worker.starter.version>5.1.7_SB3.5</powerjob.worker.starter.version>
         <fastjson.version>1.2.84</fastjson.version>
-        <powerjob.official.processors.version>5.1.7_SB3</powerjob.official.processors.version>
+        <powerjob.official.processors.version>5.1.7_SB3.5</powerjob.official.processors.version>
 
         <!-- 部署时跳过该module -->
         <maven.deploy.skip>false</maven.deploy.skip>
-        <powerjob-client.version>5.1.7_SB3</powerjob-client.version>
+        <powerjob-client.version>5.1.7_SB3.5</powerjob-client.version>
     </properties>
 
     <dependencies>

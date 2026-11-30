@@ -6,7 +6,7 @@
 
     <groupId>org.jeckxu.magical</groupId>
     <artifactId>powerjob</artifactId>
-    <version>5.1.7_SB3</version>
+    <version>5.1.7_SB3.5</version>
     <packaging>pom</packaging>
     <name>powerjob</name>
     <url>http://www.powerjob.tech</url>
