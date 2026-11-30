@@ -16,7 +16,7 @@
 
     <properties>
         <powerjob.worker.version>5.1.7_SB3</powerjob.worker.version>
-        <logback.version>1.5.18</logback.version>
+        <logback.version>1.5.38</logback.version>
         <picocli.version>4.3.2</picocli.version>
         <spring.version>6.1.21</spring.version>
 
