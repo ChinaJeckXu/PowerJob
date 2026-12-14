@@ -36,7 +36,7 @@
         <db2-jdbc.version>11.5.0.0</db2-jdbc.version>
         <postgresql.version>42.6.0</postgresql.version>
         <h2.db.version>2.2.224</h2.db.version>
-        <mongodb-driver-sync.version>4.11.5</mongodb-driver-sync.version>
+        <mongodb-driver-sync.version>5.17.0</mongodb-driver-sync.version>
 
         <zip4j.version>2.11.2</zip4j.version>
         <jgit.version>5.13.2.202306221912-r</jgit.version>
